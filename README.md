@@ -3,8 +3,12 @@ $$\color{grey}\textrm{ Once upon a time… }$$
 $$\color{white}\textrm{Irish ,, ــــــــــــــــــ ,, fictkin }$$
 
 <p align="center">
-   <img width="400" src="https://files.catbox.moe/upi3rc.jpeg" 
+  <img src="https://files.catbox.moe/lyyf6w.jpeg" width="175" />
+  <img src="https://files.catbox.moe/a4r5gu.jpeg" width="157" /> 
+  <img src="https://files.catbox.moe/pudma4.jpeg" width="182" />
 </p>
+
+
 
 $$\color{white}\textrm{god(dess) of stories ,, ــــــــــــــــ ,, skáld of the realms }$$
 $$\color{grey}\textrm{(If you haven’t, read Immortal Thor, it’s one of my favourites.) }$$
