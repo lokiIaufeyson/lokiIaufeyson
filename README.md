@@ -11,7 +11,7 @@ $$\color{white}\textrm{Irish ,, ــــــــــــــــــ ,, fictkin 
 
 
 $$\color{white}\textrm{god(dess) of stories ,, ــــــــــــــــ ,, skáld of the realms }$$
-$$\color{grey}\textrm{(If you haven’t, read Immortal Thor, it’s one of my favourites.) }$$
+$$\color{grey}\textrm{ A stray bullet shot by her father, aimlessly nestled inside her }$$
 <p align="center">
 <img width="80" src="https://files.catbox.moe/kcl5z9.gif" />
 <img width="80" src="https://files.catbox.moe/g6hg5b.gif" />
